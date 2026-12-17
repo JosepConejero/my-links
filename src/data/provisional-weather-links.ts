@@ -10,6 +10,8 @@ export const provisionalWeatherLinks: MyLink[] = [
     folder: "ROOT",
   },
   { address: "https://www.eltiempo.es/barcelona.html", linkName: "El tiempo", order: 1, folder: "ROOT" },
+  { address: "https://www.meteoblue.com/es/tiempo/semana/barcelona_espa%C3%B1a_3128760", linkName: "Meteoblue", order: 1, folder: "ROOT" },
+  { address: "https://www.msn.com/es-us/el-tiempo/pronostico/in-Barcelona,Catalu%C3%B1a?loc=eyJsIjoiQmFyY2Vsb25hIiwiciI6IkNhdGFsdcOxYSIsInIyIjoiQmFyY2Vsb25hIiwiYyI6IkVzcGHDsWEiLCJpIjoiRVMiLCJ0IjoxMDIsImciOiJlcy11cyIsIngiOiIyLjE2OTkiLCJ5IjoiNDEuMzg3OSJ9&weadegreetype=C", linkName: "MSN El Tiempo", order: 1, folder: "ROOT" },
   { address: "https://www.aemet.es/es/eltiempo/prediccion/municipios/barcelona-id08019", linkName: "Aemet", order: 1, folder: "ROOT" },
   { address: "https://www.tutiempo.net/barcelona.html", linkName: "Tu tiempo", order: 1, folder: "ROOT" },
   { address: "https://www.tutiempo.net/amp-es/barcelona.html", linkName: "Tu tiempo (amp-es)", order: 1, folder: "ROOT" },
